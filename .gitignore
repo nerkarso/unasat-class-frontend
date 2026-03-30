@@ -1,0 +1,7 @@
+.DS_Store
+.env.*
+.vscode/
+*.log*
+build/
+dist/
+node_modules/

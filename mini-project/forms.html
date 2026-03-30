@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms | Ngineer Lab</title>
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/products.css" />
+  </head>
+
+  <body>
+    <header id="header">
+      <img src="/img/logo.png" class="logo" alt="Logo" />
+      <nav class="nav">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/products.html">Products</a>
+        <a class="nav-link" href="/blog.html">Blog</a>
+        <a class="nav-link" href="/pricing.html">Pricing</a>
+        <a class="nav-link" href="/contact.html">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <h1>Forms</h1>
+      </section>
+      <section>
+        <form action="https://www.google.com/search" method="GET">
+          <input type="search" name="q" placeholder="Search something..." />
+          <button type="submit">Search Google</button>
+        </form>
+
+        <form action="https://www.youtube.com/results" method="GET">
+          <input
+            type="search"
+            name="search_query"
+            placeholder="Search something..."
+          />
+          <button type="submit">Search YouTube</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="/js/main.js" type="text/javascript"></script>
+  </body>
+</html>
